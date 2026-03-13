@@ -1,1 +1,230 @@
 
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szalony Architekt Domków dla Ptaków</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background: linear-gradient(120deg,#7ee8fa,#eec0c6);
+    color:#333;
+}
+
+/* NAV */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav h1{
+    margin:0;
+    transform:rotate(-2deg);
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    color:#333;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:50px;
+    transform:rotate(-3deg);
+}
+
+.hero p{
+    font-size:20px;
+    max-width:600px;
+    margin:auto;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    background:#ff7675;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.1) rotate(-2deg);
+}
+
+/* PROJEKTY */
+
+.projects{
+    padding:80px 20px;
+    background:white;
+    text-align:center;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:#f9f9f9;
+    padding:25px;
+    border-radius:20px;
+    transform:rotate(-1deg);
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:rotate(2deg) scale(1.05);
+}
+
+.card h3{
+    margin-top:0;
+}
+
+/* O MNIE */
+
+.about{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* KONTAKT */
+
+.contact{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    max-width:400px;
+    margin:10px auto;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    display:block;
+}
+
+.contact button{
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:#55efc4;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* STOPKA */
+
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>🐦 Szalony Architekt</h1>
+<div>
+<a href="#projekty">Projekty</a>
+<a href="#omnie">O mnie</a>
+<a href="#kontakt">Kontakt</a>
+</div>
+</nav>
+
+<section class="hero">
+<h2>Projektuję najbardziej szalone domki dla ptaków!</h2>
+<p>
+Wieże dla wróbli, zamki dla sikorek i nowoczesne apartamenty dla gołębi.
+Architektura ptasia jeszcze nigdy nie była tak kreatywna.
+</p>
+<button>Zobacz projekty</button>
+</section>
+
+<section class="projects" id="projekty">
+<h2>Moje projekty</h2>
+
+<div class="project-grid">
+
+<div class="card">
+<h3>🏰 Zamek dla wróbli</h3>
+<p>Miniaturowa twierdza z trzema wieżami i balkonem do ćwierkania.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Rakietowy domek</h3>
+<p>Dla ptaków marzących o kosmosie i wysokich lotach.</p>
+</div>
+
+<div class="card">
+<h3>🌳 Domek drzewny</h3>
+<p>Naturalny design wkomponowany w gałęzie starego dębu.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="omnie">
+<h2>Kim jestem?</h2>
+<p>
+Nazywam się Profesor Ćwierkowski. Jestem architektem,
+który zamiast wieżowców projektuje niezwykłe domki dla ptaków.
+Inspiruję się naturą, bajkami i lekkim szaleństwem.
+</p>
+</section>
+
+<section class="contact" id="kontakt">
+<h2>Zamów projekt</h2>
+
+<input type="text" placeholder="Twoje imię">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="4" placeholder="Jaki domek dla ptaka chcesz?"></textarea>
+
+<button>Wyślij</button>
+
+</section>
+
+<footer>
+© 2026 Szalony Architekt Domków dla Ptaków
+</footer>
+
+</body>
+</html>
